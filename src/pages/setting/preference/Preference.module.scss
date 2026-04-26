@@ -1,0 +1,29 @@
+.notificationItem{
+  display: flex;
+}
+
+.alarmName {
+  width: 100px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.alarmSeverity {
+  width: 120px;
+}
+
+.addBtn {
+  width: 380px;
+}
+
+.notificationName {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+.notificationChannels {
+  margin-bottom: 0;
+  color: rgba(0, 0, 0, 0.4);
+  font-size: 14px;
+}

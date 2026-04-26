@@ -1,0 +1,112 @@
+/** Dark Theme Control */
+body[data-sidebar="dark"] .navbar-brand-box {
+  background: var(--bs-sidebar-dark-bg);
+}
+
+body[data-layout-mode="dark"] {
+  ::placeholder {
+    background: var(--bs-gray-300) !important;
+    color: #f1f1f1 !important;
+  }
+
+  .ant-breadcrumb {
+    a {
+      color: #67a8e4;
+    }
+    .ant-breadcrumb-link,
+    .ant-breadcrumb-separator {
+      color: rgba(255, 255, 255, 0.5);
+    }
+  }
+
+  /** Table */
+  .ant-table-tbody {
+    background-color: var(--bs-gray-300);
+  }
+  .ant-table-row .ant-table-cell-row-hover,
+  .ant-table-wrapper .ant-table-cell-fix-right {
+    background: var(--bs-gray-300) !important;
+  }
+  .ant-table-wrapper .ant-table-thead > tr > th,
+  .ant-select-selector,
+  .ant-select-selection-placeholder,
+  .ant-form-item-control,
+  .ant-form-item-control-input,
+  .ant-form-item-control-input-content,
+  .ant-input,
+  .ant-tabs-nav-wrap,
+  .card-title,
+  .ant-card,
+  .ant-table-wrapper .ant-table-tbody > tr > td,
+  .ant-picker,
+  .ant-drawer-content,
+  .ant-menu-item-group-list,
+  .ant-dropdown-menu,
+  .ant-dropdown-menu:hover,
+  .ant-modal-content,
+  .ant-modal-header,
+  .ant-popover-content,
+  .ant-popover-inner-content,
+  .ant-popover-inner,
+  .ant-dropdown-menu-item {
+    background: var(--bs-gray-300) !important;
+    color: #f1f1f1 !important;
+  }
+  .fw-bold,
+  .card-body,
+  .ant-descriptions-item-label,
+  .ant-descriptions-item-content,
+  .ant-card-head-title,
+  .ant-card-head-title,
+  .ant-drawer-title,
+  .notification-item,
+  .ant-empty-description,
+  .ant-checkbox-wrapper,
+  .ant-form-item-label label,
+  .ant-form-item-required,
+  .ant-select-selection-item,
+  .ant-modal-title,
+  .ant-popconfirm-title,
+  .ant-popconfirm-description,
+  .anticon {
+    color: #f1f1f1 !important;
+  }
+
+  .notification-item > div {
+    padding-left: 10px;
+  }
+
+  .ant-pagination-options .ant-select-selector {
+    background: var(--bs-gray-300) !important;
+    color: #f1f1f1 !important;
+  }
+  .grid-table .ant-table-tbody > tr > td {
+    color: #f1f1f1 !important;
+  }
+
+  .ant-table-wrapper .ant-table-tbody > tr.ant-table-placeholder {
+    background: transparent;
+  }
+
+  /** Tabs */
+  .ant-tabs .ant-tabs-tab-btn {
+    color: #f1f1f1;
+  }
+  .ant-tabs .ant-tabs-tab-active {
+    margin-bottom: calc(var(--bs-nav-tabs-border-width) * -1);
+    background: 0 0;
+    border: var(--bs-nav-tabs-border-width) solid transparent;
+    border-top-left-radius: var(--bs-nav-tabs-border-radius);
+    border-top-right-radius: var(--bs-nav-tabs-border-radius);
+  }
+
+  .ant-tabs .ant-tabs-tab + .ant-tabs-tab {
+    color: var(--bs-nav-tabs-link-active-color);
+  }
+
+  .mini-stat-info {
+    div {
+      color: #f1f1f1;
+    }
+  }
+}

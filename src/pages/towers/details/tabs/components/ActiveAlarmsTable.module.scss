@@ -1,0 +1,8 @@
+.custom-table {
+  :global {
+    .ant-table-thead > tr > th {
+      font-weight: 600 !important;
+      background: #fafafa;
+    }
+  }
+}

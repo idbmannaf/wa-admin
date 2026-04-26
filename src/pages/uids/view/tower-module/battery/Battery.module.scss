@@ -1,0 +1,75 @@
+.towerModule {
+  border-radius: 8px;
+
+  .towerImage {
+    height: 370px;
+    width: 700px;
+    border-radius: 8px;
+  }
+
+  .solar {
+    width: 50px;
+    height: 100px;
+    position: absolute;
+    top: 50px;
+    right: 120px;
+    cursor: pointer;
+  }
+
+  .generator {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 130px;
+    right: 160px;
+    cursor: pointer;
+  }
+
+  .rectifier {
+    width: 50px;
+    height: 80px;
+    position: absolute;
+    top: 140px;
+    right: 35px;
+    cursor: pointer;
+  }
+
+  .btsRack {
+    width: 40px;
+    height: 60px;
+    position: absolute;
+    top: 100px;
+    right: -20px;
+    cursor: pointer;
+  }
+
+  .acPower {
+    width: 60px;
+    height: 50px;
+    position: absolute;
+    bottom: 50px;
+    right: 20px;
+    cursor: pointer;
+  }
+
+  .tower {
+    width: 50px;
+    height: 120px;
+    position: absolute;
+    top: 50px;
+    right: -120px;
+    cursor: pointer;
+  }
+
+  .battery {
+    width: 50px;
+    height: 40px;
+    position: absolute;
+    bottom: 105px;
+    right: -60px;
+    cursor: pointer;
+  }
+  .overlayStyle {
+    background: red;
+  }
+}
